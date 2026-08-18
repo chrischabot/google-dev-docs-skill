@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google developer documentation style"
+  short_description: "Write technical docs in Google style"
+  default_prompt: "Use $google-dev-docs-style to review this documentation."

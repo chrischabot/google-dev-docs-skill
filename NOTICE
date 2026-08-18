@@ -1,0 +1,23 @@
+# Third-party notices
+
+## Google developer documentation style guide
+
+Portions of `skill/SKILL.md` and the files in `skill/references/` are
+modifications based on work created and shared by Google and used according to
+terms described in the
+[Creative Commons Attribution 4.0 License][cc-by-4].
+
+Source: [Google developer documentation style guide][google-style-guide].
+
+This repository condenses, reorganizes, and adapts the source guidance into an
+agent skill and topic-specific references.
+
+The MIT License in `LICENSE` applies to original repository contributions. It
+does not replace the Creative Commons Attribution 4.0 terms for Google-derived
+material.
+
+Google and related marks are trademarks of Google LLC. This repository is not
+affiliated with or endorsed by Google.
+
+[cc-by-4]: https://creativecommons.org/licenses/by/4.0/
+[google-style-guide]: https://developers.google.com/style/
